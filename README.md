@@ -1,1 +1,1 @@
-This project has been created as part of the 42 curriculum by ## Prueba
+This project has been created as part of the 42 curriculum by ##Prueba
