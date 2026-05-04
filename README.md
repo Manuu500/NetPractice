@@ -40,4 +40,4 @@ Place the 10 exported configuration files (one per level) at the **root of your 
 
 ### AI usage
 
-Claude (claude.ai) was used to generate this README and to clarify networking concepts such as subnetting and routing logic during the exercises.
+ChatGPT was used to clarify networking concepts such as subnetting and routing logic during the exercises.
